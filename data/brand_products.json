@@ -1,8 +1,8 @@
 {
   "module": "brand_products",
   "description": "国内外床品品牌新品数据库：每日由 scripts/collect_brand_products.py 巡检品牌官网与官方旗舰店公开商品信息，通过页面快照对比识别新品。当前 items 为空属正常状态——首次联网采集后自动填充，绝不预置虚构商品。",
-  "generatedAt": "2026-11-29T12:55:57+08:00",
-  "lastCheckAt": "2026-11-29T12:55:57+08:00",
+  "generatedAt": "2026-11-30T13:34:11+08:00",
+  "lastCheckAt": "2026-11-30T13:34:11+08:00",
   "brandCount": 17,
   "categories": [
     "四件套",
@@ -878,91 +878,169 @@
       "source_platform": "品牌官网",
       "verification_status": "待核验",
       "is_demo": false
+    },
+    {
+      "id": "bp-46bbb1dfc9",
+      "brand": "parachute",
+      "brand_name": "Parachute",
+      "country": "美国",
+      "category": "毛浴巾",
+      "name": "Soft Rib Towels",
+      "model": null,
+      "series": null,
+      "price": null,
+      "currency": null,
+      "sizes": null,
+      "material": null,
+      "filling": null,
+      "craft": null,
+      "features": [],
+      "image_url": null,
+      "product_url": "https://www.parachutehome.com/products/soft-rib-towels-sage",
+      "official_release_date": null,
+      "first_detected_at": "2026-11-30T13:34:11+08:00",
+      "collected_at": "2026-11-30T13:34:11+08:00",
+      "change_type": "new",
+      "source_platform": "品牌官网",
+      "verification_status": "待核验",
+      "is_demo": false
+    },
+    {
+      "id": "bp-9187cb9f7c",
+      "brand": "parachute",
+      "brand_name": "Parachute",
+      "country": "美国",
+      "category": "毛浴巾",
+      "name": "Soft Rib Towels, White",
+      "model": null,
+      "series": null,
+      "price": null,
+      "currency": null,
+      "sizes": null,
+      "material": null,
+      "filling": null,
+      "craft": null,
+      "features": [],
+      "image_url": null,
+      "product_url": "https://www.parachutehome.com/products/soft-rib-towels-white",
+      "official_release_date": null,
+      "first_detected_at": "2026-11-30T13:34:11+08:00",
+      "collected_at": "2026-11-30T13:34:11+08:00",
+      "change_type": "new",
+      "source_platform": "品牌官网",
+      "verification_status": "待核验",
+      "is_demo": false
+    },
+    {
+      "id": "bp-b31f797c65",
+      "brand": "parachute",
+      "brand_name": "Parachute",
+      "country": "美国",
+      "category": "毛浴巾",
+      "name": "Soft Rib Towels, Bone",
+      "model": null,
+      "series": null,
+      "price": null,
+      "currency": null,
+      "sizes": null,
+      "material": null,
+      "filling": null,
+      "craft": null,
+      "features": [],
+      "image_url": null,
+      "product_url": "https://www.parachutehome.com/products/soft-rib-towels-bone",
+      "official_release_date": null,
+      "first_detected_at": "2026-11-30T13:34:11+08:00",
+      "collected_at": "2026-11-30T13:34:11+08:00",
+      "change_type": "new",
+      "source_platform": "品牌官网",
+      "verification_status": "待核验",
+      "is_demo": false
     }
   ],
   "snapshotStatus": {
     "luolai": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "mercury": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "fuanna": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "mengjie": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "beyond": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "atour-planet": {
       "products_seen": 0,
       "new_found": 0,
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "yanxuan": {
-      "error": "HTTP Error 504: Gateway Time-out",
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "products_seen": 0,
+      "new_found": 0,
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "8h": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "ikea": {
       "products_seen": 5,
       "new_found": 0,
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "muji": {
       "error": "The read operation timed out",
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "nitori": {
       "products_seen": 34,
       "new_found": 0,
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "zara-home": {
       "products_seen": 0,
       "new_found": 0,
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "hm-home": {
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "brooklinen": {
       "products_seen": 21,
       "new_found": 0,
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "parachute": {
-      "products_seen": 390,
-      "new_found": 2,
-      "checked_at": "2026-11-29T12:55:57+08:00",
+      "products_seen": 388,
+      "new_found": 3,
+      "checked_at": "2026-11-30T13:34:11+08:00",
       "gone_count": 5
     },
     "quince": {
-      "products_seen": 36,
+      "products_seen": 37,
       "new_found": 0,
-      "checked_at": "2026-11-29T12:55:57+08:00",
-      "gone_count": 2
+      "checked_at": "2026-11-30T13:34:11+08:00"
     },
     "bed-threads": {
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-11-29T12:55:57+08:00"
+      "checked_at": "2026-11-30T13:34:11+08:00"
     }
   },
   "sourcePolicy": {

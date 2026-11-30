@@ -6,14 +6,14 @@
     "https://quince.com/shop/women/bags-&-leather-goods": "Bags",
     "https://quince.com/shop/women/cashmere": "Cashmere",
     "https://quince.com/shop/women/jewelry": "Jewelry",
-    "https://quince.com/shop/women/shirts-&-blouses": "Tops",
     "https://quince.com/shop/women/shoes": "Shoes",
-    "https://quince.com/shop/women/dresses": "Dresses",
+    "https://quince.com/shop/women/shirts-&-blouses": "Tops",
     "https://quince.com/shop/home/furniture": "Furniture",
-    "https://quince.com/shop/women/jackets": "Outerwear",
+    "https://quince.com/shop/women/dresses": "Dresses",
     "https://quince.com/shop/women/skirts": "Skirts",
-    "https://quince.com/shop/home/luxe-sheets-&-bedding": "Bedding",
+    "https://quince.com/shop/women/jackets": "Outerwear",
     "https://quince.com/shop/women/jeans": "Jeans",
+    "https://quince.com/shop/home/luxe-sheets-&-bedding": "Bedding",
     "https://quince.com/shop/women/pants": "Pants",
     "https://quince.com/shop/home/rugs": "Rugs",
     "https://quince.com/shop/women/loungewear": "Lounge & Pajamas",
@@ -23,6 +23,7 @@
     "https://quince.com/shop/women/activewear": "Activewear",
     "https://quince.com/shop/home/kitchen-&-table-linens": "Kitchen & Tabletop",
     "https://quince.com/shop/home/all-bath": "Bath",
+    "https://quince.com/shop/home/curtains": "Curtains",
     "https://quince.com/shop/women/shop-all-maternity": "Maternity",
     "https://quince.com/shop/beauty-&-wellness": "Beauty & Wellness",
     "https://quince.com/shop/baby-&-kids/baby-boy": "Baby Boy",
@@ -79,7 +80,8 @@
     "https://quince.com/shop/home/best-sellers?trafficSource=footer": true,
     "https://quince.com/shop/women/jewelry?trafficSource=footer": true,
     "https://quince.com/bedding-101?trafficSource=footer": true,
-    "https://quince.com/shop/black-friday-deals": true
+    "https://quince.com/shop/black-friday-deals": true,
+    "https://quince.com/shop/home/curtains": true
   },
-  "updated_at": "2026-11-29T12:55:57+08:00"
+  "updated_at": "2026-11-30T13:34:11+08:00"
 }
