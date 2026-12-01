@@ -1,10 +1,11 @@
 {
   "urls": {
-    "https://quince.com/shop/black-friday-deals": "Shop Now",
     "https://quince.com/shop/everyday-steals": "Everyday Steals",
+    "https://quince.com/shop/gifts/under-$50": "SHOP NOW",
+    "https://quince.com/shop/women/cashmere": "SHOP NOW",
+    "https://quince.com/shop/beauty-and-wellness/premium-brands-deals": "SHOP DEALS",
     "https://quince.com/shop/women/sweaters": "Sweaters",
     "https://quince.com/shop/women/bags-&-leather-goods": "Bags",
-    "https://quince.com/shop/women/cashmere": "Cashmere",
     "https://quince.com/shop/women/jewelry": "Jewelry",
     "https://quince.com/shop/women/shoes": "Shoes",
     "https://quince.com/shop/women/shirts-&-blouses": "Tops",
@@ -32,7 +33,10 @@
     "https://quince.com/shop/baby-&-kids/toddler-girl": "Toddler Girl",
     "https://quince.com/shop/baby-&-kids/boys": "Boys",
     "https://quince.com/shop/baby-&-kids/girls": "Girls",
-    "https://quince.com/shop/gifts/under-$50": "SHOP NOW",
+    "https://quince.com/shop/all/best-sellers": "SHOP NOW",
+    "https://quince.com/home/bamboo-sheets?color=white": "White Bamboo Sheet Set",
+    "https://quince.com/home/belgian-linen-duvet-cover-set?color=natural-chambray": "Natural Chambray European Linen Duvet Cover Set",
+    "https://quince.com/shop/dressed-in-holiday-style/shop-all": "SHOP THE PARTY EDIT",
     "https://quince.com/shop/all/new-arrivals": "SHOP NOW",
     "https://quince.com/shop/home/best-sellers?trafficSource=footer": "Home",
     "https://quince.com/shop/women/jewelry?trafficSource=footer": "Jewelry",
@@ -81,7 +85,10 @@
     "https://quince.com/shop/women/jewelry?trafficSource=footer": true,
     "https://quince.com/bedding-101?trafficSource=footer": true,
     "https://quince.com/shop/black-friday-deals": true,
-    "https://quince.com/shop/home/curtains": true
+    "https://quince.com/shop/home/curtains": true,
+    "https://quince.com/shop/all/best-sellers": true,
+    "https://quince.com/home/bamboo-sheets?color=white": true,
+    "https://quince.com/home/belgian-linen-duvet-cover-set?color=natural-chambray": true
   },
-  "updated_at": "2026-11-30T13:34:11+08:00"
+  "updated_at": "2026-12-01T21:30:52+08:00"
 }
