@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T21:30:52+08:00",
+  "generatedAt": "2026-12-03T03:34:22+08:00",
   "total": 18,
   "changelog": {
-    "run_at": "2026-12-01T21:30:52+08:00",
+    "run_at": "2026-12-03T03:34:22+08:00",
     "new_count": 0,
     "total_after": 18,
     "sources_seen": [
@@ -20,7 +20,7 @@
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "title": "Wake-Up Call: View from the top with Somnigroup CMO Tom Murray",
       "titleEn": "Wake-Up Call: View from the top with Somnigroup CMO Tom Murray",
       "summary": "In the first installment of the View From the Top series, Mark and Mike are joined by Tom Murray, the CMO of Somnigroup ",
@@ -44,12 +44,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-01T21:30:45+08:00"
+      "last_collect_attempt": "2026-12-03T03:33:58+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "title": "Denver Mattress introduces Molecule mattresses at 106 stores",
       "titleEn": "Denver Mattress introduces Molecule mattresses at 106 stores",
       "summary": "Molecule is now available on showroom floors across 106 Denver Mattress locations spanning 28 states. Officially rolled ",
@@ -73,12 +73,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-01T21:30:45+08:00"
+      "last_collect_attempt": "2026-12-03T03:33:58+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "title": "Paramount Sleep partners with sleep medicine expert to strengthen retail education",
       "titleEn": "Paramount Sleep partners with sleep medicine expert to strengthen retail education",
       "summary": "Paramount Sleep Co. has inked an exclusive partnership with nationally recognized sleep medicine specialist Alison Kole,",
@@ -102,12 +102,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-01T21:30:45+08:00"
+      "last_collect_attempt": "2026-12-03T03:33:58+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "title": "Why Helix is winning at brick-and-mortar retail",
       "titleEn": "Why Helix is winning at brick-and-mortar retail",
       "summary": "When Helix co-founders Jerry Lin, Adam Tishman and Kristian von Rickenbach first shared their idea of a direct-to-consum",
@@ -130,12 +130,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-01T21:30:45+08:00"
+      "last_collect_attempt": "2026-12-03T03:33:58+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "title": "Casper’s Scrooge campaign summons Christmas spirits",
       "titleEn": "Casper’s Scrooge campaign summons Christmas spirits",
       "summary": "Casper is summoning Christmas spirits in a clever new marketing campaign co-produced by Charles Dickens. Well, Dickens d",
@@ -158,12 +158,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-01T21:30:45+08:00"
+      "last_collect_attempt": "2026-12-03T03:33:58+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "title": "Muenkel Minutes: Customer intercepts",
       "titleEn": "Muenkel Minutes: Customer intercepts",
       "summary": "While RSAs are handling multiple customers, sometimes customers drift toward the door with a from-a-distance courtesy wa",
@@ -186,12 +186,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-01T21:30:45+08:00"
+      "last_collect_attempt": "2026-12-03T03:33:58+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "title": "Which price band will see the most growth in 2027?",
       "titleEn": "Which price band will see the most growth in 2027?",
       "summary": "I asked ChatGPT what the average mattress price will be in 2027, and after combing through the websites and blogs of com",
@@ -215,7 +215,7 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-01T21:30:45+08:00"
+      "last_collect_attempt": "2026-12-03T03:33:58+08:00"
     },
     {
       "source": "bnn",
@@ -511,7 +511,7 @@
       "intel_type": "market-demand",
       "_legacy_category": "consumer-insight",
       "verification": "pending",
-      "last_collect_attempt": "2026-12-01T21:30:52+08:00"
+      "last_collect_attempt": "2026-12-03T03:34:22+08:00"
     }
   ]
 }
