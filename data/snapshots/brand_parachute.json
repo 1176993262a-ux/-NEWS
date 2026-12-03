@@ -46,7 +46,7 @@
     "https://www.parachutehome.com/products/percale-bundle-cream-f-q": "Percale Bundle, Cream",
     "https://www.parachutehome.com/products/percale-sheet-set-white-f-q": "Percale Sheet Set",
     "https://www.parachutehome.com/products/percale-sheet-set-cream-f-q": "Percale Sheet Set, Cream",
-    "https://www.parachutehome.com/products/percale-sheet-set-bone-f-q": "Percale Sheet Set, Bone",
+    "https://www.parachutehome.com/products/percale-sheet-set-bone-f-q": "Percale Sheet Set, Bone, Sold out",
     "https://www.parachutehome.com/products/linen-duvet-cover-set-bone-f-q": "Linen Duvet Cover Set",
     "https://www.parachutehome.com/products/linen-duvet-cover-set-white-f-q": "Linen Duvet Cover Set, White",
     "https://www.parachutehome.com/products/linen-duvet-cover-set-toast-f-q": "Linen Duvet Cover Set, Toast",
@@ -142,7 +142,7 @@
     "https://www.parachutehome.com/products/brushed-cotton-bundle-white-f-q-1": "Brushed Cotton Bundle",
     "https://www.parachutehome.com/products/brushed-cotton-bundle-bone-f-q-1": "Brushed Cotton Bundle, Bone",
     "https://www.parachutehome.com/products/brushed-cotton-bundle-adobe-f-q": "Brushed Cotton Bundle, Adobe",
-    "https://www.parachutehome.com/products/percale-bundle-bone-f-q": "Percale Bundle, Bone",
+    "https://www.parachutehome.com/products/percale-bundle-bone-f-q": "Percale Bundle, Bone, Sold out",
     "https://www.parachutehome.com/products/brushed-cotton-bundle-dusk-f-q-1": "Brushed Cotton Bundle",
     "https://www.parachutehome.com/products/percale-bundle-dusk-stripe-f-q": "Percale Bundle",
     "https://www.parachutehome.com/products/linen-bundle-white-f-q": "Linen Bundle",
@@ -179,7 +179,7 @@
     "https://www.parachutehome.com/products/2-2-organic-resort-stripe-bath-bundle-butter-with-honey": "2+2 Organic Resort Stripe Bath Bundle, Butter with Honey, Sold out",
     "https://www.parachutehome.com/products/2-2-organic-resort-stripe-bath-bundle-bone-with-white": "2+2 Organic Resort Stripe Bath Bundle, Bone with White",
     "https://www.parachutehome.com/products/2-2-waffle-bath-bundle-evergreen": "2+2 Waffle Bath Bundle",
-    "https://www.parachutehome.com/products/2-2-waffle-bath-bundle-white": "2+2 Waffle Bath Bundle, White, Sold out",
+    "https://www.parachutehome.com/products/2-2-waffle-bath-bundle-white": "2+2 Waffle Bath Bundle, White",
     "https://www.parachutehome.com/products/2-2-waffle-bath-bundle-bone": "2+2 Waffle Bath Bundle, Bone, Sold out",
     "https://www.parachutehome.com/products/4-4-organic-plush-bath-bundle-sage": "4+4 Organic Plush Bath Bundle",
     "https://www.parachutehome.com/products/4-4-organic-plush-bath-bundle-white": "4+4 Organic Plush Bath Bundle, White",
@@ -249,7 +249,7 @@
     "https://www.parachutehome.com/products/brushed-cotton-quilt-onyx": "Brushed Cotton Quilt",
     "https://www.parachutehome.com/products/organic-cloud-cotton-quilt-warm-grey": "Organic Cloud Cotton Quilt",
     "https://www.parachutehome.com/products/cotton-drift-comforter-warm-grey": "Cotton Drift Comforter",
-    "https://www.parachutehome.com/products/organic-cotton-puff-comforter-adobe": "Organic Cotton Puff Comforter, Adobe, Sold out",
+    "https://www.parachutehome.com/products/organic-cotton-puff-comforter-adobe": "Organic Cotton Puff Comforter, Adobe",
     "https://www.parachutehome.com/products/organic-cotton-puff-comforter-dusk": "Organic Cotton Puff Comforter",
     "https://www.parachutehome.com/products/linen-box-quilt-dusk": "Linen Box Quilt",
     "https://www.parachutehome.com/products/linen-box-quilt-moss": "Linen Box Quilt",
@@ -910,5 +910,5 @@
     "https://www.parachutehome.com/products/6-6-soft-rib-bath-bundle-adobe": true,
     "https://www.parachutehome.com/products/organic-rib-knit-throw-garnet": true
   },
-  "updated_at": "2026-12-03T03:34:23+08:00"
+  "updated_at": "2026-12-04T07:08:31+08:00"
 }
