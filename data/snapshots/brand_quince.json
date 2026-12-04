@@ -32,9 +32,11 @@
     "https://quince.com/shop/baby-&-kids/toddler-girl": "Toddler Girl",
     "https://quince.com/shop/baby-&-kids/boys": "Boys",
     "https://quince.com/shop/baby-&-kids/girls": "Girls",
+    "https://quince.com/shop/all/best-sellers": "SHOP NOW",
+    "https://quince.com/home/bamboo-sheets?color=white": "White Bamboo Sheet Set",
+    "https://quince.com/home/belgian-linen-duvet-cover-set?color=natural-chambray": "Natural Chambray European Linen Duvet Cover Set",
     "https://quince.com/shop/all/new-arrivals": "SHOP NOW",
     "https://quince.com/shop/the-little-prince": "SHOP THE COLLECTION",
-    "https://quince.com/shop/women/the-pattern-edit": "SHOP NOW",
     "https://quince.com/shop/home/best-sellers?trafficSource=footer": "Home",
     "https://quince.com/shop/women/jewelry?trafficSource=footer": "Jewelry",
     "https://quince.com/bedding-101?trafficSource=footer": "Bedding 101"
@@ -89,5 +91,5 @@
     "https://quince.com/shop/the-little-prince": true,
     "https://quince.com/shop/women/the-pattern-edit": true
   },
-  "updated_at": "2026-12-04T07:08:31+08:00"
+  "updated_at": "2026-12-04T20:22:29+08:00"
 }

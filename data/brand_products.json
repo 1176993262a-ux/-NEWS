@@ -1,8 +1,8 @@
 {
   "module": "brand_products",
   "description": "国内外床品品牌新品数据库：每日由 scripts/collect_brand_products.py 巡检品牌官网与官方旗舰店公开商品信息，通过页面快照对比识别新品。当前 items 为空属正常状态——首次联网采集后自动填充，绝不预置虚构商品。",
-  "generatedAt": "2026-12-04T07:08:31+08:00",
-  "lastCheckAt": "2026-12-04T07:08:31+08:00",
+  "generatedAt": "2026-12-04T20:22:29+08:00",
+  "lastCheckAt": "2026-12-04T20:22:29+08:00",
   "brandCount": 17,
   "categories": [
     "四件套",
@@ -1159,8 +1159,8 @@
       "product_url": "https://quince.com/home/bamboo-sheets?color=white",
       "official_release_date": null,
       "first_detected_at": "2026-12-01T21:30:52+08:00",
-      "collected_at": "2026-12-01T21:30:52+08:00",
-      "change_type": "new",
+      "collected_at": "2026-12-04T20:22:29+08:00",
+      "change_type": "revision",
       "source_platform": "品牌官网",
       "verification_status": "待核验",
       "is_demo": false
@@ -1185,8 +1185,8 @@
       "product_url": "https://quince.com/home/belgian-linen-duvet-cover-set?color=natural-chambray",
       "official_release_date": null,
       "first_detected_at": "2026-12-01T21:30:52+08:00",
-      "collected_at": "2026-12-01T21:30:52+08:00",
-      "change_type": "new",
+      "collected_at": "2026-12-04T20:22:29+08:00",
+      "change_type": "revision",
       "source_platform": "品牌官网",
       "verification_status": "待核验",
       "is_demo": false
@@ -1352,86 +1352,84 @@
     "luolai": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "mercury": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "fuanna": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "mengjie": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "beyond": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "atour-planet": {
       "products_seen": 0,
       "new_found": 0,
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "yanxuan": {
       "products_seen": 0,
       "new_found": 0,
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "8h": {
       "skipped": true,
       "reason": "official_site 未配置",
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "ikea": {
       "products_seen": 5,
       "new_found": 0,
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "muji": {
       "error": "The read operation timed out",
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "nitori": {
       "products_seen": 34,
       "new_found": 0,
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "zara-home": {
-      "products_seen": 0,
-      "new_found": 0,
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "error": "HTTP Error 403: Forbidden",
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "hm-home": {
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "brooklinen": {
       "products_seen": 16,
       "new_found": 0,
-      "checked_at": "2026-12-04T07:08:31+08:00",
-      "gone_count": 5
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "parachute": {
       "products_seen": 394,
       "new_found": 0,
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     },
     "quince": {
-      "products_seen": 38,
-      "new_found": 0,
-      "checked_at": "2026-12-04T07:08:31+08:00",
-      "gone_count": 3
+      "products_seen": 40,
+      "new_found": 2,
+      "checked_at": "2026-12-04T20:22:29+08:00",
+      "gone_count": 1
     },
     "bed-threads": {
       "error": "HTTP Error 403: Forbidden",
-      "checked_at": "2026-12-04T07:08:31+08:00"
+      "checked_at": "2026-12-04T20:22:29+08:00"
     }
   },
   "sourcePolicy": {
