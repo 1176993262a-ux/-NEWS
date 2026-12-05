@@ -35,6 +35,7 @@
     "https://quince.com/shop/all/best-sellers": "SHOP NOW",
     "https://quince.com/home/bamboo-sheets?color=white": "White Bamboo Sheet Set",
     "https://quince.com/home/belgian-linen-duvet-cover-set?color=natural-chambray": "Natural Chambray European Linen Duvet Cover Set",
+    "https://quince.com/shop/quince-x-san-francisco-ballet": "SHOP THE COLLECTION",
     "https://quince.com/shop/all/new-arrivals": "SHOP NOW",
     "https://quince.com/shop/the-little-prince": "SHOP THE COLLECTION",
     "https://quince.com/shop/home/best-sellers?trafficSource=footer": "Home",
@@ -89,7 +90,8 @@
     "https://quince.com/home/bamboo-sheets?color=white": true,
     "https://quince.com/home/belgian-linen-duvet-cover-set?color=natural-chambray": true,
     "https://quince.com/shop/the-little-prince": true,
-    "https://quince.com/shop/women/the-pattern-edit": true
+    "https://quince.com/shop/women/the-pattern-edit": true,
+    "https://quince.com/shop/quince-x-san-francisco-ballet": true
   },
-  "updated_at": "2026-12-04T20:22:29+08:00"
+  "updated_at": "2026-12-05T13:32:23+08:00"
 }
