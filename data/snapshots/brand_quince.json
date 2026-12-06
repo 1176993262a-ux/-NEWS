@@ -1,6 +1,6 @@
 {
   "urls": {
-    "https://quince.com/shop/everyday-steals": "Everyday Steals",
+    "https://quince.com/shop/everyday-steals": "Shop Now",
     "https://quince.com/shop/women/sweaters": "Sweaters",
     "https://quince.com/shop/women/bags-&-leather-goods": "Bags",
     "https://quince.com/shop/women/cashmere": "Cashmere",
@@ -35,7 +35,6 @@
     "https://quince.com/shop/all/best-sellers": "SHOP NOW",
     "https://quince.com/home/bamboo-sheets?color=white": "White Bamboo Sheet Set",
     "https://quince.com/home/belgian-linen-duvet-cover-set?color=natural-chambray": "Natural Chambray European Linen Duvet Cover Set",
-    "https://quince.com/shop/quince-x-san-francisco-ballet": "SHOP THE COLLECTION",
     "https://quince.com/shop/all/new-arrivals": "SHOP NOW",
     "https://quince.com/shop/the-little-prince": "SHOP THE COLLECTION",
     "https://quince.com/shop/home/best-sellers?trafficSource=footer": "Home",
@@ -93,5 +92,5 @@
     "https://quince.com/shop/women/the-pattern-edit": true,
     "https://quince.com/shop/quince-x-san-francisco-ballet": true
   },
-  "updated_at": "2026-12-05T13:32:23+08:00"
+  "updated_at": "2026-12-06T13:11:50+08:00"
 }

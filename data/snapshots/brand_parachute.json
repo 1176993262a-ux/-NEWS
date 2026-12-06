@@ -74,7 +74,7 @@
     "https://www.parachutehome.com/products/cloud-cotton-robe-tobacco": "Cloud Cotton Robe, Tobacco",
     "https://www.parachutehome.com/products/2-2-organic-plush-bath-bundle-white": "2+2 Organic Plush Bath Bundle",
     "https://www.parachutehome.com/products/2-2-organic-plush-bath-bundle-bone": "2+2 Organic Plush Bath Bundle, Bone",
-    "https://www.parachutehome.com/products/2-2-organic-plush-bath-bundle-adobe": "2+2 Organic Plush Bath Bundle, Adobe",
+    "https://www.parachutehome.com/products/2-2-organic-plush-bath-bundle-adobe": "2+2 Organic Plush Bath Bundle, Adobe, Sold out",
     "https://www.parachutehome.com/products/turkish-cotton-stripe-robe-sky-with-evergreen": "Turkish Cotton Stripe Robe",
     "https://www.parachutehome.com/products/turkish-cotton-stripe-robe-warm-grey-with-garnet": "Turkish Cotton Stripe Robe, Warm Grey with Garnet",
     "https://www.parachutehome.com/products/turkish-cotton-stripe-robe-ink-and-tobacco": "Turkish Cotton Stripe Robe, Ink with Tobacco",
@@ -273,7 +273,7 @@
     "https://www.parachutehome.com/products/percale-duvet-cover-moss-stripe": "Percale Duvet Cover",
     "https://www.parachutehome.com/products/percale-duvet-cover-dusk-stripe": "Percale Duvet Cover",
     "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-moss": "Brushed Cotton Duvet Cover",
-    "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-blush": "Brushed Cotton Duvet Cover, Blush, Sold out",
+    "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-blush": "Brushed Cotton Duvet Cover, Blush",
     "https://www.parachutehome.com/products/linen-duvet-cover-moss": "Linen Duvet Cover",
     "https://www.parachutehome.com/products/linen-duvet-cover-java": "Linen Duvet Cover",
     "https://www.parachutehome.com/products/heirloom-tencel-linen-duvet-cover-copy": "Linen Tencel Duvet Cover",
@@ -891,5 +891,5 @@
     "https://www.parachutehome.com/products/organic-rib-knit-throw-garnet": true,
     "https://www.parachutehome.com/products/sateen-fitted-sheet-evergreen": true
   },
-  "updated_at": "2026-12-05T13:32:23+08:00"
+  "updated_at": "2026-12-06T13:11:50+08:00"
 }
