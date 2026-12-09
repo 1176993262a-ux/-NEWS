@@ -1,11 +1,10 @@
 {
   "urls": {
-    "https://quince.com/shop/everyday-steals": "Shop Now",
+    "https://quince.com/shop/everyday-steals": "Everyday Steals",
     "https://quince.com/shop/women/sweaters": "Sweaters",
     "https://quince.com/shop/women/bags-&-leather-goods": "Bags",
     "https://quince.com/shop/women/cashmere": "Cashmere",
     "https://quince.com/shop/women/jewelry": "Jewelry",
-    "https://quince.com/shop/beauty-and-wellness/premium-brands-deals": "Limited Time",
     "https://quince.com/shop/women/shoes": "Shoes",
     "https://quince.com/shop/women/shirts-&-blouses": "Tops",
     "https://quince.com/shop/home/furniture": "Furniture",
@@ -23,7 +22,6 @@
     "https://quince.com/shop/women/activewear": "Activewear",
     "https://quince.com/shop/home/kitchen-&-table-linens": "Kitchen & Tabletop",
     "https://quince.com/shop/home/all-bath": "Bath",
-    "https://quince.com/shop/home/curtains": "Curtains",
     "https://quince.com/shop/women/shop-all-maternity": "Maternity",
     "https://quince.com/shop/beauty-&-wellness": "Beauty & Wellness",
     "https://quince.com/shop/baby-&-kids/baby-boy": "Baby Boy",
@@ -93,5 +91,5 @@
     "https://quince.com/shop/women/the-pattern-edit": true,
     "https://quince.com/shop/quince-x-san-francisco-ballet": true
   },
-  "updated_at": "2026-12-08T17:18:08+08:00"
+  "updated_at": "2026-12-09T16:55:28+08:00"
 }

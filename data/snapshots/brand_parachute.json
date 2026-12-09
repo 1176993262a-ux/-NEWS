@@ -3,6 +3,7 @@
     "https://www.parachutehome.com/collections/new-bedding": "New Bedding",
     "https://www.parachutehome.com/collections/quilts-comforters": "Relaxed, by design. → Shop Comforters",
     "https://www.parachutehome.com/collections/pillows": "We Perfected the Pillow → Shop New Side Sleeper",
+    "https://www.parachutehome.com/products/digital-gift-card": "Gift Cards",
     "https://www.parachutehome.com/collections/bed-bundles-15-off": "Bed Bundles",
     "https://www.parachutehome.com/collections/duvet-cover-sets": "Duvet Cover Sets",
     "https://www.parachutehome.com/collections/duvet-covers": "Duvet Covers",
@@ -95,8 +96,8 @@
     "https://www.parachutehome.com/products/percale-euro-sham-bone": "Percale Euro Sham, Bone",
     "https://www.parachutehome.com/products/organic-two-tone-rib-knit-throw-ink-and-sky": "Organic Two Tone Rib Knit Throw",
     "https://www.parachutehome.com/products/organic-two-tone-rib-knit-throw-moss-and-evergreen": "Organic Two Tone Rib Knit Throw, Moss and Evergreen",
+    "https://www.parachutehome.com/collections/top-of-bed": "Bring Comfort Home",
     "https://www.parachutehome.com/collections/bedding-lead-gen": "Bedding",
-    "https://www.parachutehome.com/products/digital-gift-card": "Gift Cards",
     "https://www.parachutehome.com/products/hand-stitched-velvet-quilted-sham-evergreen": "Hand Stitched Velvet Quilted Sham Set",
     "https://www.parachutehome.com/products/hand-stitched-velvet-quilted-sham-java": "Hand Stitched Velvet Quilted Sham Set, Java",
     "https://www.parachutehome.com/products/hand-stitched-velvet-quilt-evergreen": "Hand Stitched Velvet Quilt",
@@ -151,7 +152,6 @@
     "https://www.parachutehome.com/products/cotton-drift-sham-set-bone": "Cotton Drift Sham Set",
     "https://www.parachutehome.com/products/cotton-drift-sham-set-adobe": "Cotton Drift Sham Set, Adobe",
     "https://www.parachutehome.com/products/cotton-drift-sham-set-sky": "Cotton Drift Sham Set, Sky",
-    "https://www.parachutehome.com/collections/top-of-bed": "Back to Top of Bed",
     "https://www.parachutehome.com/products/madhappy-patchwork-quilt-multi": "Madhappy & Parachute Patchwork Quilt",
     "https://www.parachutehome.com/products/madhappy-super-puff-quilt-light-grey-heather": "Madhappy & Parachute Super Puff Quilt",
     "https://www.parachutehome.com/products/madhappy-super-puff-sham-set-light-grey-heather": "Madhappy & Parachute Super Puff Quilted Sham Set",
@@ -909,5 +909,5 @@
     "https://www.parachutehome.com/products/classic-sateen-euro-sham-bone": true,
     "https://www.parachutehome.com/products/classic-sateen-euro-sham-light-grey": true
   },
-  "updated_at": "2026-12-08T17:18:08+08:00"
+  "updated_at": "2026-12-09T16:55:28+08:00"
 }
