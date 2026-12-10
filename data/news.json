@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-09T16:55:28+08:00",
-  "total": 23,
+  "generatedAt": "2026-12-10T20:24:57+08:00",
+  "total": 25,
   "changelog": {
-    "run_at": "2026-12-09T16:55:28+08:00",
-    "new_count": 0,
-    "total_after": 23,
+    "run_at": "2026-12-10T20:24:57+08:00",
+    "new_count": 2,
+    "total_after": 25,
     "sources_seen": [
       "htt",
       "bnn",
@@ -20,7 +20,7 @@
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "title": "Wake-Up Call: Winning advertising for independent stores with Terry Fetterman",
       "titleEn": "Wake-Up Call: Winning advertising for independent stores with Terry Fetterman",
       "summary": "Mark and Mike talk with Terry Fetterman, founder of Tango MultiMedia, about how independent mattress retailers can compe",
@@ -44,12 +44,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-09T16:55:21+08:00"
+      "last_collect_attempt": "2026-12-10T20:24:41+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "title": "Electropedic quietly grows with focus on innovation",
       "titleEn": "Electropedic quietly grows with focus on innovation",
       "summary": "Like many bedding manufacturers, Electropedic was founded as a small family-owned operation in the 1960s. Today, it&#821",
@@ -72,12 +72,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-09T16:55:21+08:00"
+      "last_collect_attempt": "2026-12-10T20:24:41+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "title": "Gen Z likes Amazon, but doesn’t know mattress brands",
       "titleEn": "Gen Z likes Amazon, but doesn’t know mattress brands",
       "summary": "Gen Z mattress shoppers don’t have much awareness of mattress brands, our latest Consumer Insights Now study reveals. De",
@@ -101,12 +101,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-09T16:55:21+08:00"
+      "last_collect_attempt": "2026-12-10T20:24:41+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "title": "Black Friday a mixed bag for bedding retailers",
       "titleEn": "Black Friday a mixed bag for bedding retailers",
       "summary": "Electronics and apparel remain two of the most popular categories among consumers for Black Friday shopping, but in rece",
@@ -129,12 +129,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-09T16:55:21+08:00"
+      "last_collect_attempt": "2026-12-10T20:24:41+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "title": "Kingsdown partners with top-of-bed brand Lusome",
       "titleEn": "Kingsdown partners with top-of-bed brand Lusome",
       "summary": "Kingsdown has partnered with top-of-bed innovator LUSOMÉ (Lusome) to better serve the underserved segment of consumers w",
@@ -157,7 +157,65 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-09T16:55:21+08:00"
+      "last_collect_attempt": "2026-12-10T20:24:41+08:00"
+    },
+    {
+      "source": "bnn",
+      "category": "bedding-innovation",
+      "date": "2026-12-10",
+      "title": "King Koil to debut SmartFit 360 system at Las Vegas Market",
+      "titleEn": "King Koil to debut SmartFit 360 system at Las Vegas Market",
+      "summary": "King Koil, in partnership with Scanfit, will introduce SmartFit 360, an innovative, support-first mattress diagnostic an",
+      "url": "https://beddingnewsnow.com/blog/2026/12/09/king-koil-to-debut-smartfit-360-system-at-las-vegas-market/",
+      "tags": [
+        "mattress",
+        "bedding"
+      ],
+      "source_url": "https://beddingnewsnow.com/blog/2026/12/09/king-koil-to-debut-smartfit-360-system-at-las-vegas-market/",
+      "published_at": "2026-12-10",
+      "collected_at": "2026-12-10T20:24:41+08:00",
+      "source_type": "auto-rss",
+      "verification_status": "已核验",
+      "is_demo": false,
+      "featured": false,
+      "id": "fe18cf21782e6",
+      "event_id": "fe18cf21782e6",
+      "_url_normalized": "beddingnewsnow.com/blog/2026/12/09/king-koil-to-debut-smartfit-360-system-at-las-vegas-market",
+      "evidence_id": "ev-e18cf21782e6",
+      "entity_id": "fe18cf21782e6",
+      "intel_type": "product-launch",
+      "_legacy_category": "bedding-innovation",
+      "verification": "verified",
+      "last_collect_attempt": "2026-12-10T20:24:41+08:00"
+    },
+    {
+      "source": "bnn",
+      "category": "bedding-innovation",
+      "date": "2026-12-10",
+      "title": "Spring Air says Pleasant Mattress Chapter 11 will not impact customer service",
+      "titleEn": "Spring Air says Pleasant Mattress Chapter 11 will not impact customer service",
+      "summary": "Spring Air International said the Chapter 11 filing by its California licensee, Pleasant Mattress, is not expected to af",
+      "url": "https://beddingnewsnow.com/blog/2026/12/09/spring-air-says-pleasant-mattress-chapter-11-will-not-impact-customer-service/",
+      "tags": [
+        "mattress",
+        "bedding"
+      ],
+      "source_url": "https://beddingnewsnow.com/blog/2026/12/09/spring-air-says-pleasant-mattress-chapter-11-will-not-impact-customer-service/",
+      "published_at": "2026-12-10",
+      "collected_at": "2026-12-10T20:24:41+08:00",
+      "source_type": "auto-rss",
+      "verification_status": "已核验",
+      "is_demo": false,
+      "featured": false,
+      "id": "f385e158ba6c5",
+      "event_id": "f385e158ba6c5",
+      "_url_normalized": "beddingnewsnow.com/blog/2026/12/09/spring-air-says-pleasant-mattress-chapter-11-will-not-impact-customer-service",
+      "evidence_id": "ev-385e158ba6c5",
+      "entity_id": "f385e158ba6c5",
+      "intel_type": "product-launch",
+      "_legacy_category": "bedding-innovation",
+      "verification": "verified",
+      "last_collect_attempt": "2026-12-10T20:24:41+08:00"
     },
     {
       "source": "bnn",
@@ -653,7 +711,7 @@
       "intel_type": "market-demand",
       "_legacy_category": "consumer-insight",
       "verification": "pending",
-      "last_collect_attempt": "2026-12-09T16:55:28+08:00"
+      "last_collect_attempt": "2026-12-10T20:24:57+08:00"
     }
   ]
 }

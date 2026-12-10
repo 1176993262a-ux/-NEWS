@@ -1,5 +1,6 @@
 {
   "urls": {
+    "https://quince.com/shop/gifts-by-recipient": "Shop Now",
     "https://quince.com/shop/everyday-steals": "Everyday Steals",
     "https://quince.com/shop/women/sweaters": "Sweaters",
     "https://quince.com/shop/women/bags-&-leather-goods": "Bags",
@@ -30,12 +31,9 @@
     "https://quince.com/shop/baby-&-kids/toddler-girl": "Toddler Girl",
     "https://quince.com/shop/baby-&-kids/boys": "Boys",
     "https://quince.com/shop/baby-&-kids/girls": "Girls",
-    "https://quince.com/shop/all/best-sellers": "SHOP NOW",
-    "https://quince.com/home/bamboo-sheets?color=white": "White Bamboo Sheet Set",
-    "https://quince.com/home/belgian-linen-duvet-cover-set?color=natural-chambray": "Natural Chambray European Linen Duvet Cover Set",
     "https://quince.com/shop/quince-x-san-francisco-ballet": "SHOP THE COLLECTION",
     "https://quince.com/shop/all/new-arrivals": "SHOP NOW",
-    "https://quince.com/shop/the-little-prince": "SHOP THE COLLECTION",
+    "https://quince.com/shop/quince-edition": "SHOP THE COLLECTION",
     "https://quince.com/shop/home/best-sellers?trafficSource=footer": "Home",
     "https://quince.com/shop/women/jewelry?trafficSource=footer": "Jewelry",
     "https://quince.com/bedding-101?trafficSource=footer": "Bedding 101"
@@ -89,7 +87,9 @@
     "https://quince.com/home/belgian-linen-duvet-cover-set?color=natural-chambray": true,
     "https://quince.com/shop/the-little-prince": true,
     "https://quince.com/shop/women/the-pattern-edit": true,
-    "https://quince.com/shop/quince-x-san-francisco-ballet": true
+    "https://quince.com/shop/quince-x-san-francisco-ballet": true,
+    "https://quince.com/shop/gifts-by-recipient": true,
+    "https://quince.com/shop/quince-edition": true
   },
-  "updated_at": "2026-12-09T16:55:28+08:00"
+  "updated_at": "2026-12-10T20:24:57+08:00"
 }
