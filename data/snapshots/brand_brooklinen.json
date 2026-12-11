@@ -3,6 +3,7 @@
     "https://www.brooklinen.com/collections/all-sheets": "All Sheets",
     "https://www.brooklinen.com/pages/all-bed": "All Bedding",
     "https://www.brooklinen.com/collections/duvet-inserts-pillows": "Duvet Inserts & Pillows",
+    "https://www.brooklinen.com/products/rise-ai-giftcard?variant=39366654132314": "Shop Now",
     "https://www.brooklinen.com/products/rise-ai-giftcard": "E-Gift Card",
     "https://www.brooklinen.com/collections/all-sheets?filter.p.m.filter.fabric=Luxe+Sateen": "Luxe Sateen Luxuriously soft, smooth",
     "https://www.brooklinen.com/collections/all-sheets?filter.p.m.filter.fabric=Classic+Percale": "Classic Percale <!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}-->Wonderfully crisp, cool",
@@ -39,7 +40,8 @@
     "https://www.brooklinen.com/collections/all-sheets?filter.p.m.filter.fabric=Washed+Classic+Percale": true,
     "https://www.brooklinen.com/collections/all-sheets?filter.p.m.filter.fabric=Washed+European+Linen": true,
     "https://www.brooklinen.com/collections/all-sheets?filter.p.m.filter.fabric=Heathered+Cashmere": true,
-    "https://www.brooklinen.com/collections/all-sheets?filter.p.m.filter.fabric=Brushed+Flannel": true
+    "https://www.brooklinen.com/collections/all-sheets?filter.p.m.filter.fabric=Brushed+Flannel": true,
+    "https://www.brooklinen.com/products/rise-ai-giftcard?variant=39366654132314": true
   },
-  "updated_at": "2026-12-10T20:24:57+08:00"
+  "updated_at": "2026-12-11T21:05:08+08:00"
 }
