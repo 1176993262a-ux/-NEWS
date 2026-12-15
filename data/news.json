@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-14T19:52:19+08:00",
-  "total": 30,
+  "generatedAt": "2026-12-16T01:52:18+08:00",
+  "total": 33,
   "changelog": {
-    "run_at": "2026-12-14T19:52:19+08:00",
-    "new_count": 1,
-    "total_after": 30,
+    "run_at": "2026-12-16T01:52:18+08:00",
+    "new_count": 3,
+    "total_after": 33,
     "sources_seen": [
       "htt",
       "bnn",
@@ -20,35 +20,7 @@
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-14",
-      "title": "Bedding brands expand, relocate ahead of Winter Las Vegas Market",
-      "titleEn": "Bedding brands expand, relocate ahead of Winter Las Vegas Market",
-      "summary": "With a slate of renewed contracts, relocations and expanded showrooms, the bedding industry is expanding its presence at",
-      "url": "https://beddingnewsnow.com/blog/2026/12/11/bedding-brands-expand-relocate-ahead-of-winter-las-vegas-market/",
-      "tags": [
-        "bedding"
-      ],
-      "source_url": "https://beddingnewsnow.com/blog/2026/12/11/bedding-brands-expand-relocate-ahead-of-winter-las-vegas-market/",
-      "published_at": "2026-12-12",
-      "collected_at": "2026-12-12T21:13:44+08:00",
-      "source_type": "auto-rss",
-      "verification_status": "已核验",
-      "is_demo": false,
-      "featured": false,
-      "id": "f415ea9eea4fa",
-      "event_id": "f415ea9eea4fa",
-      "_url_normalized": "beddingnewsnow.com/blog/2026/12/11/bedding-brands-expand-relocate-ahead-of-winter-las-vegas-market",
-      "evidence_id": "ev-415ea9eea4fa",
-      "entity_id": "f415ea9eea4fa",
-      "intel_type": "product-launch",
-      "_legacy_category": "bedding-innovation",
-      "verification": "verified",
-      "last_collect_attempt": "2026-12-14T19:52:13+08:00"
-    },
-    {
-      "source": "bnn",
-      "category": "bedding-innovation",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "title": "The most creative bedding promotions of 2026",
       "titleEn": "The most creative bedding promotions of 2026",
       "summary": "Tentpole holidays create urgency among consumers, but they&#8217;re not the only way to sell a mattress. In 2026, shoppe",
@@ -72,12 +44,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-14T19:52:13+08:00"
+      "last_collect_attempt": "2026-12-16T01:52:13+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "title": "Producers see another down year for mattress units",
       "titleEn": "Producers see another down year for mattress units",
       "summary": "The mattress industry appears headed for another down year, according to a survey of mattress manufacturing executives. ",
@@ -102,12 +74,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-14T19:52:13+08:00"
+      "last_collect_attempt": "2026-12-16T01:52:13+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "title": "Muenkel Minutes: Handling multiple customers review",
       "titleEn": "Muenkel Minutes: Handling multiple customers review",
       "summary": "Here are 13 bullet points recapping how to handle multiple customers. These few minutes are worth a fortune to your busi",
@@ -130,12 +102,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-14T19:52:13+08:00"
+      "last_collect_attempt": "2026-12-16T01:52:13+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "title": "Bedding News Now’s Top 10 most-read articles of 2026",
       "titleEn": "Bedding News Now’s Top 10 most-read articles of 2026",
       "summary": "The end of the year can be slow for business. But one opportunity this time of year is to look back at the previous year",
@@ -155,6 +127,119 @@
       "_url_normalized": "beddingnewsnow.com/blog/2026/12/13/bedding-news-nows-top-10-most-read-articles-of-2026",
       "evidence_id": "ev-5c5f5b6dd69e",
       "entity_id": "f5c5f5b6dd69e",
+      "intel_type": "product-launch",
+      "_legacy_category": "bedding-innovation",
+      "verification": "verified",
+      "last_collect_attempt": "2026-12-16T01:52:13+08:00"
+    },
+    {
+      "source": "bnn",
+      "category": "bedding-innovation",
+      "date": "2026-12-15",
+      "title": "Symphony Sleep engineers solutions to help retailers protect margins",
+      "titleEn": "Symphony Sleep engineers solutions to help retailers protect margins",
+      "summary": "Symphony Sleep is taking adjustable base innovation beyond features and functionality with its latest engineering achiev",
+      "url": "https://beddingnewsnow.com/blog/2026/12/15/symphony-sleep-engineers-solutions-to-help-retailers-protect-margins/",
+      "tags": [
+        "bedding"
+      ],
+      "source_url": "https://beddingnewsnow.com/blog/2026/12/15/symphony-sleep-engineers-solutions-to-help-retailers-protect-margins/",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-16T01:52:13+08:00",
+      "source_type": "auto-rss",
+      "verification_status": "已核验",
+      "is_demo": false,
+      "featured": false,
+      "id": "fb67c1f3fd471",
+      "event_id": "fb67c1f3fd471",
+      "_url_normalized": "beddingnewsnow.com/blog/2026/12/15/symphony-sleep-engineers-solutions-to-help-retailers-protect-margins",
+      "evidence_id": "ev-b67c1f3fd471",
+      "entity_id": "fb67c1f3fd471",
+      "intel_type": "product-launch",
+      "_legacy_category": "bedding-innovation",
+      "verification": "verified",
+      "last_collect_attempt": "2026-12-16T01:52:13+08:00"
+    },
+    {
+      "source": "bnn",
+      "category": "bedding-innovation",
+      "date": "2026-12-15",
+      "title": "Precision Textiles helps mattress manufacturers navigate California’s 2027 FR regulatory changes",
+      "titleEn": "Precision Textiles helps mattress manufacturers navigate California’s 2027 FR regulatory changes",
+      "summary": "As new California mattress flammability regulations take effect on January 1, 2027, Precision Textiles is helping mattre",
+      "url": "https://beddingnewsnow.com/blog/2026/12/14/precision-textiles-helps-mattress-manufacturers-navigate-californias-2027-fr-regulatory-changes/",
+      "tags": [
+        "mattress",
+        "bedding"
+      ],
+      "source_url": "https://beddingnewsnow.com/blog/2026/12/14/precision-textiles-helps-mattress-manufacturers-navigate-californias-2027-fr-regulatory-changes/",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-16T01:52:13+08:00",
+      "source_type": "auto-rss",
+      "verification_status": "已核验",
+      "is_demo": false,
+      "featured": false,
+      "id": "ffbb1854a6274",
+      "event_id": "ffbb1854a6274",
+      "_url_normalized": "beddingnewsnow.com/blog/2026/12/14/precision-textiles-helps-mattress-manufacturers-navigate-californias-2027-fr-regulatory-changes",
+      "evidence_id": "ev-fbb1854a6274",
+      "entity_id": "ffbb1854a6274",
+      "intel_type": "product-launch",
+      "_legacy_category": "bedding-innovation",
+      "verification": "verified",
+      "last_collect_attempt": "2026-12-16T01:52:13+08:00"
+    },
+    {
+      "source": "bnn",
+      "category": "bedding-innovation",
+      "date": "2026-12-15",
+      "title": "Sinomax USA named Company of the Year for Second consecutive year by Business Intelligence Group",
+      "titleEn": "Sinomax USA named Company of the Year for Second consecutive year by Business Intelligence Group",
+      "summary": "Sinomax USA has been named Company of the Year in the 2026 BIG Awards for Business, marking its second consecutive year ",
+      "url": "https://beddingnewsnow.com/blog/2026/12/14/sinomax-usa-named-company-of-the-year-for-second-consecutive-year-by-business-intelligence-group/",
+      "tags": [
+        "bedding"
+      ],
+      "source_url": "https://beddingnewsnow.com/blog/2026/12/14/sinomax-usa-named-company-of-the-year-for-second-consecutive-year-by-business-intelligence-group/",
+      "published_at": "2026-12-15",
+      "collected_at": "2026-12-16T01:52:13+08:00",
+      "source_type": "auto-rss",
+      "verification_status": "已核验",
+      "is_demo": false,
+      "featured": false,
+      "id": "fbbf6e6e1260d",
+      "event_id": "fbbf6e6e1260d",
+      "_url_normalized": "beddingnewsnow.com/blog/2026/12/14/sinomax-usa-named-company-of-the-year-for-second-consecutive-year-by-business-intelligence-group",
+      "evidence_id": "ev-bbf6e6e1260d",
+      "entity_id": "fbbf6e6e1260d",
+      "intel_type": "product-launch",
+      "_legacy_category": "bedding-innovation",
+      "verification": "verified",
+      "last_collect_attempt": "2026-12-16T01:52:13+08:00"
+    },
+    {
+      "source": "bnn",
+      "category": "bedding-innovation",
+      "date": "2026-12-14",
+      "title": "Bedding brands expand, relocate ahead of Winter Las Vegas Market",
+      "titleEn": "Bedding brands expand, relocate ahead of Winter Las Vegas Market",
+      "summary": "With a slate of renewed contracts, relocations and expanded showrooms, the bedding industry is expanding its presence at",
+      "url": "https://beddingnewsnow.com/blog/2026/12/11/bedding-brands-expand-relocate-ahead-of-winter-las-vegas-market/",
+      "tags": [
+        "bedding"
+      ],
+      "source_url": "https://beddingnewsnow.com/blog/2026/12/11/bedding-brands-expand-relocate-ahead-of-winter-las-vegas-market/",
+      "published_at": "2026-12-12",
+      "collected_at": "2026-12-12T21:13:44+08:00",
+      "source_type": "auto-rss",
+      "verification_status": "已核验",
+      "is_demo": false,
+      "featured": false,
+      "id": "f415ea9eea4fa",
+      "event_id": "f415ea9eea4fa",
+      "_url_normalized": "beddingnewsnow.com/blog/2026/12/11/bedding-brands-expand-relocate-ahead-of-winter-las-vegas-market",
+      "evidence_id": "ev-415ea9eea4fa",
+      "entity_id": "f415ea9eea4fa",
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
@@ -854,7 +939,7 @@
       "intel_type": "market-demand",
       "_legacy_category": "consumer-insight",
       "verification": "pending",
-      "last_collect_attempt": "2026-12-14T19:52:19+08:00"
+      "last_collect_attempt": "2026-12-16T01:52:18+08:00"
     }
   ]
 }
