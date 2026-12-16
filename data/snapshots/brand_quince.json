@@ -2,6 +2,7 @@
   "urls": {
     "https://quince.com/shop/gifts-by-recipient": "Shop Now",
     "https://quince.com/shop/everyday-steals": "Everyday Steals",
+    "https://quince.com/shop/all/best-sellers": "Best Sellers",
     "https://quince.com/shop/women/cashmere": "Cashmere",
     "https://quince.com/shop/women/jewelry": "Jewelry",
     "https://quince.com/shop/women/sweaters": "Sweaters",
@@ -91,5 +92,5 @@
     "https://quince.com/shop/gifts-by-recipient": true,
     "https://quince.com/shop/quince-edition": true
   },
-  "updated_at": "2026-12-16T01:52:18+08:00"
+  "updated_at": "2026-12-16T18:44:56+08:00"
 }
