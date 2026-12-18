@@ -1,6 +1,6 @@
 {
   "urls": {
-    "https://quince.com/shop/gifts-by-recipient": "Shop Now",
+    "https://quince.com/shop/arrives-by-christmas": "Shop Now",
     "https://quince.com/shop/everyday-steals": "Everyday Steals",
     "https://quince.com/shop/women/cashmere": "Cashmere",
     "https://quince.com/shop/women/jewelry": "Jewelry",
@@ -89,7 +89,8 @@
     "https://quince.com/shop/women/the-pattern-edit": true,
     "https://quince.com/shop/quince-x-san-francisco-ballet": true,
     "https://quince.com/shop/gifts-by-recipient": true,
-    "https://quince.com/shop/quince-edition": true
+    "https://quince.com/shop/quince-edition": true,
+    "https://quince.com/shop/arrives-by-christmas": true
   },
-  "updated_at": "2026-12-17T12:09:47+08:00"
+  "updated_at": "2026-12-18T11:30:26+08:00"
 }
