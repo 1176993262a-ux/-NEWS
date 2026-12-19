@@ -2,19 +2,20 @@
   "urls": {
     "https://quince.com/shop/arrives-by-christmas": "Shop Now",
     "https://quince.com/shop/everyday-steals": "Everyday Steals",
+    "https://quince.com/shop/all/best-sellers": "Best Sellers",
     "https://quince.com/shop/women/cashmere": "Cashmere",
     "https://quince.com/shop/women/jewelry": "Jewelry",
     "https://quince.com/shop/women/sweaters": "Sweaters",
     "https://quince.com/shop/women/dresses": "Dresses",
-    "https://quince.com/shop/women/jackets": "Outerwear",
     "https://quince.com/shop/women/pants": "Pants",
+    "https://quince.com/shop/women/jackets": "Outerwear",
     "https://quince.com/shop/home/furniture": "Furniture",
-    "https://quince.com/shop/home/luxe-sheets-&-bedding": "Bedding",
     "https://quince.com/shop/women/shoes": "Shoes",
-    "https://quince.com/shop/women/shirts-&-blouses": "Tops",
+    "https://quince.com/shop/home/luxe-sheets-&-bedding": "Bedding",
     "https://quince.com/shop/women/skirts": "Skirts",
-    "https://quince.com/shop/women/bags-&-leather-goods": "Bags",
+    "https://quince.com/shop/women/shirts-&-blouses": "Tops",
     "https://quince.com/shop/women/jeans": "Jeans",
+    "https://quince.com/shop/women/bags-&-leather-goods": "Bags",
     "https://quince.com/shop/women/loungewear": "Lounge & Pajamas",
     "https://quince.com/shop/home/rugs": "Rugs",
     "https://quince.com/shop/women/tees": "Tees & Tanks",
@@ -23,6 +24,7 @@
     "https://quince.com/shop/women/activewear": "Activewear",
     "https://quince.com/shop/home/kitchen-&-table-linens": "Kitchen & Tabletop",
     "https://quince.com/shop/home/all-bath": "Bath",
+    "https://quince.com/shop/home/candles": "Home Fragrance",
     "https://quince.com/shop/women/shop-all-maternity": "Maternity",
     "https://quince.com/shop/beauty-&-wellness": "Beauty & Wellness",
     "https://quince.com/shop/baby-&-kids/girls": "Girls",
@@ -90,7 +92,8 @@
     "https://quince.com/shop/quince-x-san-francisco-ballet": true,
     "https://quince.com/shop/gifts-by-recipient": true,
     "https://quince.com/shop/quince-edition": true,
-    "https://quince.com/shop/arrives-by-christmas": true
+    "https://quince.com/shop/arrives-by-christmas": true,
+    "https://quince.com/shop/home/candles": true
   },
-  "updated_at": "2026-12-18T11:30:26+08:00"
+  "updated_at": "2026-12-19T11:26:18+08:00"
 }
