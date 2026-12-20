@@ -35,6 +35,7 @@
     "https://quince.com/shop/baby-&-kids/baby-boy": "Baby Boy",
     "https://quince.com/shop/quince-x-san-francisco-ballet": "SHOP THE COLLECTION",
     "https://quince.com/shop/all/new-arrivals": "SHOP NOW",
+    "https://quince.com/home/european-linen-piped-duvet-cover-set?color=toffee%2Fespresso": "Toffee/Espresso European Linen Piped Duvet Cover Set",
     "https://quince.com/shop/quince-edition": "SHOP THE COLLECTION",
     "https://quince.com/shop/home/best-sellers?trafficSource=footer": "Home",
     "https://quince.com/shop/women/jewelry?trafficSource=footer": "Jewelry",
@@ -93,7 +94,8 @@
     "https://quince.com/shop/gifts-by-recipient": true,
     "https://quince.com/shop/quince-edition": true,
     "https://quince.com/shop/arrives-by-christmas": true,
-    "https://quince.com/shop/home/candles": true
+    "https://quince.com/shop/home/candles": true,
+    "https://quince.com/home/european-linen-piped-duvet-cover-set?color=toffee%2Fespresso": true
   },
-  "updated_at": "2026-12-19T11:26:18+08:00"
+  "updated_at": "2026-12-20T11:06:39+08:00"
 }

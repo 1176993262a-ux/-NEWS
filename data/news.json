@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T11:26:18+08:00",
+  "generatedAt": "2026-12-20T11:06:39+08:00",
   "total": 35,
   "changelog": {
-    "run_at": "2026-12-19T11:26:18+08:00",
-    "new_count": 2,
+    "run_at": "2026-12-20T11:06:39+08:00",
+    "new_count": 0,
     "total_after": 35,
     "sources_seen": [
       "htt",
@@ -20,7 +20,7 @@
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "The most creative bedding promotions of 2026",
       "titleEn": "The most creative bedding promotions of 2026",
       "summary": "Tentpole holidays create urgency among consumers, but they&#8217;re not the only way to sell a mattress. In 2026, shoppe",
@@ -44,12 +44,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-19T11:26:12+08:00"
+      "last_collect_attempt": "2026-12-20T11:06:34+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "Bedding News Now’s Top 10 most-read articles of 2026",
       "titleEn": "Bedding News Now’s Top 10 most-read articles of 2026",
       "summary": "The end of the year can be slow for business. But one opportunity this time of year is to look back at the previous year",
@@ -72,12 +72,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-19T11:26:12+08:00"
+      "last_collect_attempt": "2026-12-20T11:06:34+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "Symphony Sleep engineers solutions to help retailers protect margins",
       "titleEn": "Symphony Sleep engineers solutions to help retailers protect margins",
       "summary": "Symphony Sleep is taking adjustable base innovation beyond features and functionality with its latest engineering achiev",
@@ -100,12 +100,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-19T11:26:12+08:00"
+      "last_collect_attempt": "2026-12-20T11:06:34+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "Precision Textiles helps mattress manufacturers navigate California’s 2027 FR regulatory changes",
       "titleEn": "Precision Textiles helps mattress manufacturers navigate California’s 2027 FR regulatory changes",
       "summary": "As new California mattress flammability regulations take effect on January 1, 2027, Precision Textiles is helping mattre",
@@ -129,12 +129,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-19T11:26:12+08:00"
+      "last_collect_attempt": "2026-12-20T11:06:34+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "Sinomax USA named Company of the Year for Second consecutive year by Business Intelligence Group",
       "titleEn": "Sinomax USA named Company of the Year for Second consecutive year by Business Intelligence Group",
       "summary": "Sinomax USA has been named Company of the Year in the 2026 BIG Awards for Business, marking its second consecutive year ",
@@ -157,12 +157,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-19T11:26:12+08:00"
+      "last_collect_attempt": "2026-12-20T11:06:34+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "Execs: Santa doesn’t see mattresses on wish lists",
       "titleEn": "Execs: Santa doesn’t see mattresses on wish lists",
       "summary": "Why can’t mattresses get some gift-giving love at Christmas? Busy mattress executives, preparing for their own holiday c",
@@ -186,12 +186,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-19T11:26:12+08:00"
+      "last_collect_attempt": "2026-12-20T11:06:34+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "title": "Wake-Up Call: View from the top with Keith Koenig",
       "titleEn": "Wake-Up Call: View from the top with Keith Koenig",
       "summary": "In the second installment of the View From The Top series, Mark and Mike are joined by Keith Koenig, City Home Chairman,",
@@ -214,7 +214,7 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-19T11:26:12+08:00"
+      "last_collect_attempt": "2026-12-20T11:06:34+08:00"
     },
     {
       "source": "bnn",
@@ -996,7 +996,7 @@
       "intel_type": "market-demand",
       "_legacy_category": "consumer-insight",
       "verification": "pending",
-      "last_collect_attempt": "2026-12-19T11:26:18+08:00"
+      "last_collect_attempt": "2026-12-20T11:06:39+08:00"
     }
   ]
 }

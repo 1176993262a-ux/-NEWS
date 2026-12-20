@@ -221,11 +221,10 @@
     "https://www.parachutehome.com/products/linen-bundle-moss-f-q": "Linen Bundle",
     "https://www.parachutehome.com/products/percale-bundle-sky-f-q": "Percale Bundle",
     "https://www.parachutehome.com/products/heirloom-tencel-linen-bundle-warm-grey-f-q": "Linen Tencel Bundle",
-    "https://www.parachutehome.com/products/madhappy-parachute-brushed-cotton-duvet-cover-set-blue-plaid-f-q": "Madhappy & Parachute Brushed Cotton Duvet Cover Set",
-    "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-set-white-f-q": "Madhappy & Parachute Brushed Cotton Duvet Cover Set, White",
-    "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-set-bone-f-q": "Madhappy & Parachute Brushed Cotton Duvet Cover Set, Bone",
     "https://www.parachutehome.com/products/percale-duvet-cover-set-bone-f-q": "Percale Duvet Cover Set, Bone",
     "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-set-sky-f-q": "Brushed Cotton Duvet Cover Set",
+    "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-set-white-f-q": "Brushed Cotton Duvet Cover Set, White",
+    "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-set-bone-f-q": "Brushed Cotton Duvet Cover Set, Bone",
     "https://www.parachutehome.com/products/linen-tencel-duvet-cover-set-dusk-f-q": "Linen Tencel Duvet Cover Set",
     "https://www.parachutehome.com/products/linen-tencel-duvet-cover-set-white-f-q": "Linen Tencel Duvet Cover Set, White",
     "https://www.parachutehome.com/products/linen-tencel-duvet-cover-set-bone-f-q": "Linen Tencel Duvet Cover Set, Bone",
@@ -253,6 +252,7 @@
     "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-set-bone-stripe-f-q": "Brushed Cotton Duvet Cover Set",
     "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-set-adobe-stripe-f-q": "Brushed Cotton Duvet Cover Set",
     "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-set-pebble-f-q": "Brushed Cotton Duvet Cover Set",
+    "https://www.parachutehome.com/products/linen-duvet-cover-set-onyx-f-q": "Linen Duvet Cover Set",
     "https://www.parachutehome.com/products/percale-duvet-cover-moss": "Percale Duvet Cover",
     "https://www.parachutehome.com/products/linen-duvet-cover-bone-stripe": "Linen Duvet Cover",
     "https://www.parachutehome.com/products/linen-duvet-cover-white": "Linen Duvet Cover, White",
@@ -907,7 +907,8 @@
     "https://www.parachutehome.com/products/classic-sateen-euro-sham-light-grey": true,
     "https://www.parachutehome.com/products/organic-mosaic-robe-multi": true,
     "https://www.parachutehome.com/products/madhappy-parachute-brushed-cotton-duvet-cover-set-blue-plaid-f-q": true,
-    "https://www.parachutehome.com/products/madhappy-parachute-brushed-cotton-duvet-cover-set-soft-sol-f-q": true
+    "https://www.parachutehome.com/products/madhappy-parachute-brushed-cotton-duvet-cover-set-soft-sol-f-q": true,
+    "https://www.parachutehome.com/products/linen-duvet-cover-set-onyx-f-q": true
   },
-  "updated_at": "2026-12-19T11:26:18+08:00"
+  "updated_at": "2026-12-20T11:06:39+08:00"
 }
