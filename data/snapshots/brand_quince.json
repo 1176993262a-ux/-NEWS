@@ -1,8 +1,9 @@
 {
   "urls": {
-    "https://quince.com/shop/arrives-by-christmas": "Shop Now",
+    "https://quince.com/shop/dressed-in-holiday-style/shop-all": "The NYE Edit",
     "https://quince.com/shop/everyday-steals": "Everyday Steals",
-    "https://quince.com/shop/all/best-sellers": "Best Sellers",
+    "https://quince.com/shop/dressed-in-holiday-style": "SHOP NYE EDIT",
+    "https://quince.com/shop/men/dressed-in-holiday-style": "SHOP NYE EDIT",
     "https://quince.com/shop/women/cashmere": "Cashmere",
     "https://quince.com/shop/women/jewelry": "Jewelry",
     "https://quince.com/shop/women/sweaters": "Sweaters",
@@ -24,7 +25,6 @@
     "https://quince.com/shop/women/activewear": "Activewear",
     "https://quince.com/shop/home/kitchen-&-table-linens": "Kitchen & Tabletop",
     "https://quince.com/shop/home/all-bath": "Bath",
-    "https://quince.com/shop/home/candles": "Home Fragrance",
     "https://quince.com/shop/women/shop-all-maternity": "Maternity",
     "https://quince.com/shop/beauty-&-wellness": "Beauty & Wellness",
     "https://quince.com/shop/baby-&-kids/girls": "Girls",
@@ -33,8 +33,12 @@
     "https://quince.com/shop/baby-&-kids/toddler-boy": "Toddler Boy",
     "https://quince.com/shop/baby-&-kids/baby-girl": "Baby Girl",
     "https://quince.com/shop/baby-&-kids/baby-boy": "Baby Boy",
-    "https://quince.com/shop/quince-x-san-francisco-ballet": "SHOP THE COLLECTION",
+    "https://quince.com/shop/all/best-sellers": "SHOP NOW",
+    "https://quince.com/home/comforters-&-pillows/premium-all-season-down-alternative-comforter?color=white": "White Premium Down Alternative Duvet Insert",
+    "https://quince.com/home/bamboo-sheets?color=sand": "Sand Bamboo Sheet Set",
+    "https://quince.com/shop/cold-weather-shop/women": "SHOP PUFFER",
     "https://quince.com/shop/all/new-arrivals": "SHOP NOW",
+    "https://quince.com/home/european-linen-piped-duvet-cover-set?color=toffee%2Fespresso": "Toffee/Espresso European Linen Piped Duvet Cover Set",
     "https://quince.com/shop/quince-edition": "SHOP THE COLLECTION",
     "https://quince.com/shop/home/best-sellers?trafficSource=footer": "Home",
     "https://quince.com/shop/women/jewelry?trafficSource=footer": "Jewelry",
@@ -94,7 +98,12 @@
     "https://quince.com/shop/quince-edition": true,
     "https://quince.com/shop/arrives-by-christmas": true,
     "https://quince.com/shop/home/candles": true,
-    "https://quince.com/home/european-linen-piped-duvet-cover-set?color=toffee%2Fespresso": true
+    "https://quince.com/home/european-linen-piped-duvet-cover-set?color=toffee%2Fespresso": true,
+    "https://quince.com/shop/dressed-in-holiday-style": true,
+    "https://quince.com/shop/men/dressed-in-holiday-style": true,
+    "https://quince.com/home/comforters-&-pillows/premium-all-season-down-alternative-comforter?color=white": true,
+    "https://quince.com/home/bamboo-sheets?color=sand": true,
+    "https://quince.com/shop/cold-weather-shop/women": true
   },
-  "updated_at": "2026-12-21T11:29:03+08:00"
+  "updated_at": "2026-12-22T13:03:50+08:00"
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-21T11:29:03+08:00",
+  "generatedAt": "2026-12-22T13:03:49+08:00",
   "total": 38,
   "changelog": {
-    "run_at": "2026-12-21T11:29:03+08:00",
-    "new_count": 3,
+    "run_at": "2026-12-22T13:03:49+08:00",
+    "new_count": 0,
     "total_after": 38,
     "sources_seen": [
       "htt",
@@ -20,7 +20,7 @@
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "title": "Symphony Sleep engineers solutions to help retailers protect margins",
       "titleEn": "Symphony Sleep engineers solutions to help retailers protect margins",
       "summary": "Symphony Sleep is taking adjustable base innovation beyond features and functionality with its latest engineering achiev",
@@ -43,12 +43,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-21T11:28:58+08:00"
+      "last_collect_attempt": "2026-12-22T13:03:44+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "title": "Execs: Santa doesn’t see mattresses on wish lists",
       "titleEn": "Execs: Santa doesn’t see mattresses on wish lists",
       "summary": "Why can’t mattresses get some gift-giving love at Christmas? Busy mattress executives, preparing for their own holiday c",
@@ -72,15 +72,15 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-21T11:28:58+08:00"
+      "last_collect_attempt": "2026-12-22T13:03:44+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "title": "Wake-Up Call: View from the top with Keith Koenig",
       "titleEn": "Wake-Up Call: View from the top with Keith Koenig",
-      "summary": "In the second installment of the View From The Top series, Mark and Mike are joined by Keith Koenig, City Home Chairman,",
+      "summary": "In the second installment of the View From the Top series, Mark and Mike are joined by Keith Koenig, City Home chairman,",
       "url": "https://beddingnewsnow.com/blog/2026/12/18/wake-up-call-view-from-the-top-with-keith-koenig/",
       "tags": [
         "bedding"
@@ -100,15 +100,15 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-21T11:28:58+08:00"
+      "last_collect_attempt": "2026-12-22T13:03:44+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "title": "Bedding industry insiders reflect on challenging 2026",
       "titleEn": "Bedding industry insiders reflect on challenging 2026",
-      "summary": "With fewer than 20 days left in 2026, most can agree that this year was challenging for bedding retailers and manufactur",
+      "summary": "With less than two weeks left in 2026, most can agree that this year was challenging for bedding retailers and manufactu",
       "url": "https://beddingnewsnow.com/blog/2026/12/20/bedding-industry-insiders-reflect-on-challenging-2026/",
       "tags": [
         "bedding"
@@ -128,15 +128,15 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-21T11:28:58+08:00"
+      "last_collect_attempt": "2026-12-22T13:03:44+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "title": "Restonic launches podcast to answer consumers’ most-asked mattress questions",
       "titleEn": "Restonic launches podcast to answer consumers’ most-asked mattress questions",
-      "summary": "Can you buy your way to better sleep? That’s one of the questions Stefani Van der Voort and chiropractor Dr. Nick Beneve",
+      "summary": "Can you buy your way to better sleep? That’s one of the questions Stefani Van der Voort and chiropractor Nick Benevento ",
       "url": "https://beddingnewsnow.com/blog/2026/12/20/restonic-launches-podcast-to-answer-consumers-most-asked-mattress-questions/",
       "tags": [
         "mattress",
@@ -157,12 +157,12 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-21T11:28:58+08:00"
+      "last_collect_attempt": "2026-12-22T13:03:44+08:00"
     },
     {
       "source": "bnn",
       "category": "bedding-innovation",
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "title": "3 lessons I learned from bedding retailers in 2026",
       "titleEn": "3 lessons I learned from bedding retailers in 2026",
       "summary": "New Year’s is one of my favorite holidays. Not because I like to do anything special, honestly. Most years, I stay home,",
@@ -185,7 +185,7 @@
       "intel_type": "product-launch",
       "_legacy_category": "bedding-innovation",
       "verification": "verified",
-      "last_collect_attempt": "2026-12-21T11:28:58+08:00"
+      "last_collect_attempt": "2026-12-22T13:03:44+08:00"
     },
     {
       "source": "bnn",
@@ -1081,7 +1081,7 @@
       "intel_type": "market-demand",
       "_legacy_category": "consumer-insight",
       "verification": "pending",
-      "last_collect_attempt": "2026-12-21T11:29:03+08:00"
+      "last_collect_attempt": "2026-12-22T13:03:49+08:00"
     }
   ]
 }
