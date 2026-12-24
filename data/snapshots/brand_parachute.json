@@ -98,10 +98,6 @@
     "https://www.parachutehome.com/products/organic-two-tone-rib-knit-throw-moss-and-evergreen": "Organic Two Tone Rib Knit Throw, Moss and Evergreen",
     "https://www.parachutehome.com/products/organic-mosaic-robe-multi": "Shop Mosaic Robe",
     "https://www.parachutehome.com/collections/bedding-lead-gen": "Bedding",
-    "https://www.parachutehome.com/products/hand-stitched-velvet-quilted-sham-evergreen": "Hand Stitched Velvet Quilted Sham Set",
-    "https://www.parachutehome.com/products/hand-stitched-velvet-quilted-sham-java": "Hand Stitched Velvet Quilted Sham Set, Java",
-    "https://www.parachutehome.com/products/hand-stitched-velvet-quilt-evergreen": "Hand Stitched Velvet Quilt",
-    "https://www.parachutehome.com/products/hand-stitched-velvet-quilt-java": "Hand Stitched Velvet Quilt, Java",
     "https://www.parachutehome.com/products/madhappy-percale-pillowcase-set-pink-plaid": "Madhappy & Parachute Printed Percale Pillowcase Set",
     "https://www.parachutehome.com/products/percale-pillowcase-set-white": "Madhappy & Parachute Printed Percale Pillowcase Set, White",
     "https://www.parachutehome.com/products/percale-pillowcase-set-cream": "Madhappy & Parachute Printed Percale Pillowcase Set, Cream",
@@ -151,6 +147,11 @@
     "https://www.parachutehome.com/products/cotton-drift-sham-set-bone": "Cotton Drift Sham Set",
     "https://www.parachutehome.com/products/cotton-drift-sham-set-adobe": "Cotton Drift Sham Set, Adobe",
     "https://www.parachutehome.com/products/cotton-drift-sham-set-sky": "Cotton Drift Sham Set, Sky",
+    "https://www.parachutehome.com/products/cotton-drift-sham-set-dusk": "Cotton Drift Sham Set",
+    "https://www.parachutehome.com/products/cotton-drift-comforter-dusk": "Cotton Drift Comforter",
+    "https://www.parachutehome.com/products/cotton-drift-comforter-bone": "Cotton Drift Comforter, Bone",
+    "https://www.parachutehome.com/products/cotton-drift-comforter-adobe": "Cotton Drift Comforter, Adobe",
+    "https://www.parachutehome.com/products/cotton-drift-sham-set-warm-grey": "Cotton Drift Sham Set",
     "https://www.parachutehome.com/collections/top-of-bed": "Back to Top of Bed",
     "https://www.parachutehome.com/products/madhappy-patchwork-quilt-multi": "Madhappy & Parachute Patchwork Quilt",
     "https://www.parachutehome.com/products/madhappy-super-puff-quilt-light-grey-heather": "Madhappy & Parachute Super Puff Quilt",
@@ -174,6 +175,8 @@
     "https://www.parachutehome.com/products/linen-box-quilt-dusk": "Linen Box Quilt",
     "https://www.parachutehome.com/products/linen-box-quilt-moss": "Linen Box Quilt",
     "https://www.parachutehome.com/products/linen-box-quilt-tobacco": "Linen Box Quilt",
+    "https://www.parachutehome.com/products/hand-stitched-velvet-quilt-java": "Hand Stitched Velvet Quilt",
+    "https://www.parachutehome.com/products/hand-stitched-velvet-quilt-evergreen": "Hand Stitched Velvet Quilt, Evergreen",
     "https://www.parachutehome.com/products/down-pillow-bundle": "Down Pillow Bundle",
     "https://www.parachutehome.com/products/down-alternative-pillow-bundle": "Down Alternative Pillow Bundle",
     "https://www.parachutehome.com/products/down-side-sleeper-pillow-1": "Down Side Sleeper Pillow",
@@ -910,7 +913,10 @@
     "https://www.parachutehome.com/products/madhappy-parachute-brushed-cotton-duvet-cover-set-blue-plaid-f-q": true,
     "https://www.parachutehome.com/products/madhappy-parachute-brushed-cotton-duvet-cover-set-soft-sol-f-q": true,
     "https://www.parachutehome.com/products/linen-duvet-cover-set-onyx-f-q": true,
-    "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-set-evergreen-f-q": true
+    "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-set-evergreen-f-q": true,
+    "https://www.parachutehome.com/products/cotton-drift-sham-set-dusk": true,
+    "https://www.parachutehome.com/products/cotton-drift-comforter-dusk": true,
+    "https://www.parachutehome.com/products/cotton-drift-sham-set-warm-grey": true
   },
-  "updated_at": "2026-12-23T12:19:41+08:00"
+  "updated_at": "2026-12-24T12:26:50+08:00"
 }
