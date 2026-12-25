@@ -1,6 +1,5 @@
 {
   "urls": {
-    "https://quince.com/shop/dressed-in-holiday-style/shop-all": "The NYE Edit",
     "https://quince.com/shop/everyday-steals": "Everyday Steals",
     "https://quince.com/shop/women/cashmere": "Cashmere",
     "https://quince.com/shop/women/jewelry": "Jewelry",
@@ -34,11 +33,11 @@
     "https://quince.com/shop/baby-&-kids/baby-boy": "Baby Boy",
     "https://quince.com/shop/all/new-arrivals": "SHOP NOW",
     "https://quince.com/home/european-linen-piped-duvet-cover-set?color=toffee%2Fespresso": "Toffee/Espresso European Linen Piped Duvet Cover Set",
-    "https://quince.com/shop/cold-weather-shop/women": "SHOP PUFFER",
+    "https://quince.com/shop/quince-edition": "SHOP THE COLLECTION",
     "https://quince.com/shop/all/best-sellers": "SHOP NOW",
     "https://quince.com/home/comforters-&-pillows/premium-all-season-down-alternative-comforter?color=white": "White Premium Down Alternative Duvet Insert",
     "https://quince.com/home/bamboo-sheets?color=sand": "Sand Bamboo Sheet Set",
-    "https://quince.com/shop/quince-edition": "SHOP THE COLLECTION",
+    "https://quince.com/shop/quince-x-san-francisco-ballet": "SHOP THE COLLECTION",
     "https://quince.com/shop/home/best-sellers?trafficSource=footer": "Home",
     "https://quince.com/shop/women/jewelry?trafficSource=footer": "Jewelry",
     "https://quince.com/bedding-101?trafficSource=footer": "Bedding 101"
@@ -104,5 +103,5 @@
     "https://quince.com/home/bamboo-sheets?color=sand": true,
     "https://quince.com/shop/cold-weather-shop/women": true
   },
-  "updated_at": "2026-12-24T12:26:50+08:00"
+  "updated_at": "2026-12-25T12:05:23+08:00"
 }
