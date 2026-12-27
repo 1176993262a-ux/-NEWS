@@ -1,6 +1,5 @@
 {
   "urls": {
-    "https://www.parachutehome.com/products/digital-gift-card": "Send a Gift Card",
     "https://www.parachutehome.com/collections/best-sellers-bedding": "Best Selling Bedding",
     "https://www.parachutehome.com/collections/bed-bundles-15-off": "15% off Bedding Bundles",
     "https://www.parachutehome.com/collections/towel-bundles": "15% off Bath Bundles",
@@ -17,8 +16,8 @@
     "https://www.parachutehome.com/collections/heirloom-tencel-linen-bedding": "Linen Tencel Cooling. Calming.",
     "https://www.parachutehome.com/collections/baby-blankets": "Baby Blankets",
     "https://www.parachutehome.com/collections/crib-sheets": "Crib Sheets",
-    "https://www.parachutehome.com/products/custom-percale-bundle": "15% off Percale Bundles",
-    "https://www.parachutehome.com/products/custom-linen-bundle-15-off": "15% off Linen Bundles",
+    "https://www.parachutehome.com/products/custom-percale-bundle": "20% off Percale Bundles",
+    "https://www.parachutehome.com/products/custom-linen-bundle-15-off": "20% off Linen Bundles",
     "https://www.parachutehome.com/collections/bedding-inserts": "Pillows & Duvets",
     "https://www.parachutehome.com/collections/duvets-1": "Duvet Inserts",
     "https://www.parachutehome.com/collections/mattress-toppers-pads": "Mattress Toppers & Pads",
@@ -98,6 +97,7 @@
     "https://www.parachutehome.com/products/organic-two-tone-rib-knit-throw-moss-and-evergreen": "Organic Two Tone Rib Knit Throw, Moss and Evergreen",
     "https://www.parachutehome.com/products/organic-mosaic-robe-multi": "Shop Mosaic Robe",
     "https://www.parachutehome.com/collections/bedding-lead-gen": "Bedding",
+    "https://www.parachutehome.com/products/digital-gift-card": "Gift Cards",
     "https://www.parachutehome.com/products/brushed-cotton-sheet-set-white-f-q": "Brushed Cotton Sheet Set",
     "https://www.parachutehome.com/products/brushed-cotton-sheet-set-bone-f-q": "Brushed Cotton Sheet Set, Bone",
     "https://www.parachutehome.com/products/brushed-cotton-sheet-set-blush-f-q": "Brushed Cotton Sheet Set, Blush, Sold out",
@@ -221,11 +221,11 @@
     "https://www.parachutehome.com/products/2-2-organic-plush-bath-bundle-sky": "2+2 Organic Plush Bath Bundle",
     "https://www.parachutehome.com/products/2-2-organic-resort-stripe-bath-bundle-sage-with-russet": "2+2 Organic Resort Stripe Bath Bundle, Sage with Russet, Sold out",
     "https://www.parachutehome.com/products/4-4-organic-mosaic-bath-bundle-moss-and-dusk": "4+4 Organic Mosaic Bath Bundle",
-    "https://www.parachutehome.com/products/4-4-organic-plush-bath-bundle-adobe": "4+4 Organic Plush Bath Bundle, Adobe",
+    "https://www.parachutehome.com/products/4-4-organic-plush-bath-bundle-adobe": "4+4 Organic Plush Bath Bundle, Adobe, Sold out",
     "https://www.parachutehome.com/products/6-6-classic-turkish-cotton-bath-bundle-dusk": "6+6 Classic Turkish Cotton Bath Bundle",
     "https://www.parachutehome.com/products/6-6-organic-mosaic-bath-bundle-moss-and-dusk": "6+6 Organic Mosaic Bath Bundle, Moss and Dusk",
     "https://www.parachutehome.com/products/4-4-soft-rib-bath-bundle-dusk": "4+4 Soft Rib Bath Bundle",
-    "https://www.parachutehome.com/products/6-6-organic-plush-bath-bundle-adobe": "6+6 Organic Plush Bath Bundle, Adobe",
+    "https://www.parachutehome.com/products/6-6-organic-plush-bath-bundle-adobe": "6+6 Organic Plush Bath Bundle, Adobe, Sold out",
     "https://www.parachutehome.com/products/6-6-soft-rib-bath-bundle-adobe": "6+6 Soft Rib Bath Bundle, Adobe",
     "https://www.parachutehome.com/collections/top-of-bed": "Back to Top of Bed",
     "https://www.parachutehome.com/products/relaxed-cotton-comforter-adobe": "Relaxed Cotton Comforter, Adobe",
@@ -937,5 +937,5 @@
     "https://www.parachutehome.com/products/cotton-drift-comforter-dusk": true,
     "https://www.parachutehome.com/products/cotton-drift-sham-set-warm-grey": true
   },
-  "updated_at": "2026-12-26T12:03:24+08:00"
+  "updated_at": "2026-12-27T11:45:52+08:00"
 }
