@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:30:37+08:00",
+  "generatedAt": "2026-12-30T12:28:36+08:00",
   "sources": [
     {
       "source_id": "htt",
@@ -7,9 +7,9 @@
       "status": "success_no_items",
       "valid_items": 0,
       "error": "",
-      "checked_at": "2026-12-29T13:30:30+08:00",
+      "checked_at": "2026-12-30T12:28:31+08:00",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-29T13:30:30+08:00"
+      "last_success_at": "2026-12-30T12:28:31+08:00"
     },
     {
       "source_id": "bnn",
@@ -17,9 +17,9 @@
       "status": "success",
       "valid_items": 6,
       "error": "",
-      "checked_at": "2026-12-29T13:30:32+08:00",
+      "checked_at": "2026-12-30T12:28:32+08:00",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-29T13:30:32+08:00"
+      "last_success_at": "2026-12-30T12:28:32+08:00"
     },
     {
       "source_id": "cnhfa",
@@ -27,9 +27,9 @@
       "status": "success_no_items",
       "valid_items": 0,
       "error": "",
-      "checked_at": "2026-12-29T13:30:32+08:00",
+      "checked_at": "2026-12-30T12:28:32+08:00",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-29T13:30:32+08:00"
+      "last_success_at": "2026-12-30T12:28:32+08:00"
     },
     {
       "source_id": "heimtextil",
@@ -37,9 +37,9 @@
       "status": "success_no_items",
       "valid_items": 0,
       "error": "",
-      "checked_at": "2026-12-29T13:30:34+08:00",
+      "checked_at": "2026-12-30T12:28:33+08:00",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-29T13:30:34+08:00"
+      "last_success_at": "2026-12-30T12:28:33+08:00"
     },
     {
       "source_id": "intertextile",
@@ -47,9 +47,9 @@
       "status": "success_no_items",
       "valid_items": 0,
       "error": "",
-      "checked_at": "2026-12-29T13:30:35+08:00",
+      "checked_at": "2026-12-30T12:28:34+08:00",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-29T13:30:35+08:00"
+      "last_success_at": "2026-12-30T12:28:34+08:00"
     },
     {
       "source_id": "materials",
@@ -57,9 +57,9 @@
       "status": "success_no_items",
       "valid_items": 0,
       "error": "",
-      "checked_at": "2026-12-29T13:30:37+08:00",
+      "checked_at": "2026-12-30T12:28:36+08:00",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-29T13:30:37+08:00"
+      "last_success_at": "2026-12-30T12:28:36+08:00"
     },
     {
       "source_id": "wgsn",
@@ -67,9 +67,9 @@
       "status": "success_no_items",
       "valid_items": 0,
       "error": "",
-      "checked_at": "2026-12-29T13:30:37+08:00",
+      "checked_at": "2026-12-30T12:28:36+08:00",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-29T13:30:37+08:00"
+      "last_success_at": "2026-12-30T12:28:36+08:00"
     },
     {
       "source_id": "xhs",
@@ -77,9 +77,9 @@
       "status": "success",
       "valid_items": 1,
       "error": "",
-      "checked_at": "2026-12-29T13:30:37+08:00",
+      "checked_at": "2026-12-30T12:28:36+08:00",
       "consecutive_failures": 0,
-      "last_success_at": "2026-12-29T13:30:37+08:00"
+      "last_success_at": "2026-12-30T12:28:36+08:00"
     }
   ]
 }
