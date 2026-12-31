@@ -49,7 +49,7 @@
     "https://www.parachutehome.com/products/percale-sheet-set-bone-f-q": "Percale Sheet Set, Bone",
     "https://www.parachutehome.com/products/linen-duvet-cover-set-bone-f-q": "Linen Duvet Cover Set",
     "https://www.parachutehome.com/products/linen-duvet-cover-set-white-f-q": "Linen Duvet Cover Set, White",
-    "https://www.parachutehome.com/products/linen-duvet-cover-set-toast-f-q": "Linen Duvet Cover Set, Toast",
+    "https://www.parachutehome.com/products/linen-duvet-cover-set-toast-f-q": "Linen Duvet Cover Set, Toast, Sold out",
     "https://www.parachutehome.com/products/organic-cotton-puff-comforter-moss": "Organic Cotton Puff Comforter",
     "https://www.parachutehome.com/products/organic-cotton-puff-comforter-white": "Organic Cotton Puff Comforter, White",
     "https://www.parachutehome.com/products/organic-cotton-puff-comforter-bone": "Organic Cotton Puff Comforter, Bone",
@@ -147,7 +147,7 @@
     "https://www.parachutehome.com/products/percale-bundle-dusk-stripe-f-q": "Percale Bundle",
     "https://www.parachutehome.com/products/linen-bundle-white-f-q": "Linen Bundle",
     "https://www.parachutehome.com/products/linen-bundle-bone-f-q": "Linen Bundle, Bone",
-    "https://www.parachutehome.com/products/linen-bundle-toast-f-q": "Linen Bundle, Toast",
+    "https://www.parachutehome.com/products/linen-bundle-toast-f-q": "Linen Bundle, Toast, Sold out",
     "https://www.parachutehome.com/products/linen-bundle-dusk-f-q": "Linen Bundle",
     "https://www.parachutehome.com/products/brushed-cotton-bundle-pebble-f-q": "Brushed Cotton Bundle",
     "https://www.parachutehome.com/products/brushed-cotton-bundle-evergreen-f-q-1": "Brushed Cotton Bundle",
@@ -942,5 +942,5 @@
     "https://www.parachutehome.com/products/percale-duvet-cover-set-ink-f-q": true,
     "https://www.parachutehome.com/products/heirloom-tencel-linen-duvet-cover-set-warm-grey-f-q": true
   },
-  "updated_at": "2026-12-30T12:28:36+08:00"
+  "updated_at": "2026-12-31T12:37:49+08:00"
 }
