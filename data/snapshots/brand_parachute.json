@@ -16,8 +16,8 @@
     "https://www.parachutehome.com/collections/heirloom-tencel-linen-bedding": "Linen Tencel Cooling. Calming.",
     "https://www.parachutehome.com/collections/baby-blankets": "Baby Blankets",
     "https://www.parachutehome.com/collections/crib-sheets": "Crib Sheets",
-    "https://www.parachutehome.com/products/custom-percale-bundle": "20% off Percale Bundles",
-    "https://www.parachutehome.com/products/custom-linen-bundle-15-off": "20% off Linen Bundles",
+    "https://www.parachutehome.com/products/custom-percale-bundle": "15% off Percale Bundles",
+    "https://www.parachutehome.com/products/custom-linen-bundle-15-off": "15% off Linen Bundles",
     "https://www.parachutehome.com/collections/bedding-inserts": "Pillows & Duvets",
     "https://www.parachutehome.com/collections/duvets-1": "Duvet Inserts",
     "https://www.parachutehome.com/collections/mattress-toppers-pads": "Mattress Toppers & Pads",
@@ -46,7 +46,7 @@
     "https://www.parachutehome.com/products/percale-bundle-cream-f-q": "Percale Bundle, Cream",
     "https://www.parachutehome.com/products/percale-sheet-set-white-f-q": "Percale Sheet Set",
     "https://www.parachutehome.com/products/percale-sheet-set-cream-f-q": "Percale Sheet Set, Cream",
-    "https://www.parachutehome.com/products/percale-sheet-set-bone-f-q": "Percale Sheet Set, Bone",
+    "https://www.parachutehome.com/products/percale-sheet-set-bone-f-q": "Percale Sheet Set, Bone, Sold out",
     "https://www.parachutehome.com/products/linen-duvet-cover-set-bone-f-q": "Linen Duvet Cover Set",
     "https://www.parachutehome.com/products/linen-duvet-cover-set-white-f-q": "Linen Duvet Cover Set, White",
     "https://www.parachutehome.com/products/linen-duvet-cover-set-toast-f-q": "Linen Duvet Cover Set, Toast, Sold out",
@@ -142,7 +142,7 @@
     "https://www.parachutehome.com/products/brushed-cotton-bundle-white-f-q-1": "Brushed Cotton Bundle",
     "https://www.parachutehome.com/products/brushed-cotton-bundle-bone-f-q-1": "Brushed Cotton Bundle, Bone",
     "https://www.parachutehome.com/products/brushed-cotton-bundle-adobe-f-q": "Brushed Cotton Bundle, Adobe",
-    "https://www.parachutehome.com/products/percale-bundle-bone-f-q": "Percale Bundle, Bone",
+    "https://www.parachutehome.com/products/percale-bundle-bone-f-q": "Percale Bundle, Bone, Sold out",
     "https://www.parachutehome.com/products/brushed-cotton-bundle-dusk-f-q-1": "Brushed Cotton Bundle",
     "https://www.parachutehome.com/products/percale-bundle-dusk-stripe-f-q": "Percale Bundle",
     "https://www.parachutehome.com/products/linen-bundle-white-f-q": "Linen Bundle",
@@ -335,7 +335,6 @@
     "https://www.parachutehome.com/products/organic-cloud-cotton-duvet-cover-set-moss": "Organic Cloud Cotton Duvet Cover Set, Heathered Moss, Sold out",
     "https://www.parachutehome.com/products/heirloom-tencel-linen-duvet-cover-set-warm-grey-f-q": "Linen Tencel Duvet Cover Set",
     "https://www.parachutehome.com/products/percale-duvet-cover-moss": "Percale Duvet Cover",
-    "https://www.parachutehome.com/products/linen-duvet-cover-bone-stripe": "Linen Duvet Cover",
     "https://www.parachutehome.com/products/madhappy-parachute-brushed-cotton-duvet-cover-blue-plaid": "Madhappy & Parachute Brushed Cotton Duvet Cover",
     "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-white": "Madhappy & Parachute Brushed Cotton Duvet Cover, White",
     "https://www.parachutehome.com/products/brushed-cotton-duvet-cover-bone": "Madhappy & Parachute Brushed Cotton Duvet Cover, Bone",
@@ -366,6 +365,7 @@
     "https://www.parachutehome.com/products/percale-duvet-cover-dusk": "Percale Duvet Cover",
     "https://www.parachutehome.com/products/percale-duvet-cover-sky": "Percale Duvet Cover",
     "https://www.parachutehome.com/products/percale-duvet-cover-adobe-stripe": "Percale Duvet Cover",
+    "https://www.parachutehome.com/products/percale-duvet-cover-pebble-stripe": "Percale Duvet Cover",
     "https://www.parachutehome.com/products/vintage-linen-bed-blanket-warm-grey": "Vintage Linen Bed Blanket",
     "https://www.parachutehome.com/products/vintage-linen-bed-blanket-natural": "Vintage Linen Bed Blanket, Natural",
     "https://www.parachutehome.com/products/vintage-linen-bed-blanket-ink": "Vintage Linen Bed Blanket, Ink",
@@ -942,5 +942,5 @@
     "https://www.parachutehome.com/products/percale-duvet-cover-set-ink-f-q": true,
     "https://www.parachutehome.com/products/heirloom-tencel-linen-duvet-cover-set-warm-grey-f-q": true
   },
-  "updated_at": "2026-12-31T12:37:49+08:00"
+  "updated_at": "2027-01-01T12:52:52+08:00"
 }
